@@ -1,0 +1,42 @@
+/* ==========================
+   🌈 테마 색상 변수 (필수)
+   ========================== */
+:root {
+  --bg: #FFF9F3;
+  --card: #ffffff;
+  --text: #333;
+  --accent: #FF7A00;
+  --accent-light: #FFD2A3;
+}
+
+/* 라이트 테마 */
+[data-theme="light"] {
+  --bg: #ffffff;
+  --card: #ffffff;
+  --text: #333;
+  --accent: #5AAEFF;
+  --accent-light: #BBDFFF;
+}
+
+/* 다크 테마 */
+[data-theme="dark"] {
+  --bg: #1E1E1E;
+  --card: #2A2A2A;
+  --text: #EEE;
+  --accent: #FF8F00;
+  --accent-light: #FFB866;
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+
+}

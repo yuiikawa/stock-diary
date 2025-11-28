@@ -1,0 +1,120 @@
+.summary-wrapper {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px;
+  padding-bottom: 120px;
+  background: #FFF9F3;
+}
+
+.summary-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #FF7A00;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.summary-card {
+  background: white;
+  border-radius: 24px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 18px rgba(255, 150, 60, 0.15);
+}
+
+.profit-card .label {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 6px;
+}
+
+.profit-number {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.profit-number.positive {
+  color: #FF7A00;
+}
+
+.profit-number.negative {
+  color: #ff3b30;
+}
+
+.summary-row {
+  display: flex;
+  gap: 14px;
+}
+
+.summary-small-card {
+  flex: 1;
+  background: white;
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 4px 14px rgba(255, 150, 60, 0.12);
+}
+
+.summary-small-card .label {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 6px;
+}
+
+.summary-small-card .number {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.number.red {
+  color: #ff6b6b;
+}
+
+.number.blue {
+  color: #4d9aff;
+}
+
+.summary-section {
+  margin-top: 24px;
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 14px rgba(255, 150, 60, 0.12);
+}
+
+.summary-section h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #FF7A00;
+}
+
+.item-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  font-size: 15px;
+  border-bottom: 1px solid #ffe0c4;
+}
+
+.item-row:last-child {
+  border-bottom: none;
+}
+
+.stock-name {
+  font-weight: 600;
+}
+
+.mood-icon {
+  font-size: 24px;
+}
+
+.empty {
+  text-align: center;
+  color: #bbb;
+  padding: 14px 0;
+}
+
+.footer-space {
+  height: 40px;
+}

@@ -1,0 +1,64 @@
+.perf-wrapper {
+  padding: 20px;
+  background: var(--bg);
+  min-height: 100vh;
+}
+
+.perf-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: var(--text);
+}
+
+.perf-empty {
+  margin-top: 120px;
+  text-align: center;
+  color: #bbb;
+}
+
+.perf-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.perf-card {
+  background: var(--card);
+  padding: 16px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.perf-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.perf-name {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--text);
+}
+
+.roi {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.roi.positive {
+  color: #3134e3; /* 파란색 */
+}
+
+.roi.negative {
+  color: #e53935; /* 빨강 */
+}
+
+.perf-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 14px;
+  color: var(--text);
+}

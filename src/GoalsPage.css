@@ -1,0 +1,122 @@
+.goals-wrapper {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px;
+  padding-bottom: 120px;
+  background: #FFF9F3;
+}
+
+.goals-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #FF7A00;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Progress */
+.progress-box {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 16px rgba(255, 150, 60, 0.12);
+}
+
+.progress-label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 16px;
+  background: #ffe4c4;
+  border-radius: 12px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #FF7A00;
+  border-radius: 12px;
+  transition: 0.25s;
+}
+
+/* Input */
+.goal-input-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.goal-input-box input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid #ffd9b3;
+  background: #fff9f3;
+}
+
+.goal-input-box button {
+  padding: 14px 20px;
+  background: #FF7A00;
+  color: white;
+  border-radius: 14px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Goals List */
+.goals-list {
+  margin-top: 10px;
+}
+
+.goal-card {
+  background: white;
+  padding: 16px;
+  border-radius: 18px;
+  margin-bottom: 14px;
+  box-shadow: 0 4px 12px rgba(255, 150, 60, 0.12);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.goal-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.goal-text {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.goal-text.done {
+  color: #bbb;
+  text-decoration: line-through;
+}
+
+.delete-btn {
+  border: none;
+  background: #ffe2e2;
+  color: #ff3b30;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.empty {
+  padding: 20px;
+  text-align: center;
+  color: #aaa;
+}
+
+.bottom-space {
+  height: 60px;
+}
