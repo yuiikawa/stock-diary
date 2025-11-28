@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/stock-diary/static/css/main.ffbe29f1.css",
+    "main.js": "/stock-diary/static/js/main.0315043e.js",
+    "static/js/453.70104229.chunk.js": "/stock-diary/static/js/453.70104229.chunk.js",
+    "index.html": "/stock-diary/index.html",
+    "main.ffbe29f1.css.map": "/stock-diary/static/css/main.ffbe29f1.css.map",
+    "main.0315043e.js.map": "/stock-diary/static/js/main.0315043e.js.map",
+    "453.70104229.chunk.js.map": "/stock-diary/static/js/453.70104229.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ffbe29f1.css",
+    "static/js/main.0315043e.js"
+  ]
+}
